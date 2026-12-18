@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 import { useState, useEffect, Suspense } from 'react'
 import Link from 'next/link'
 import { useRouter, useSearchParams } from 'next/navigation'
@@ -129,7 +129,7 @@ function CheckoutContent() {
     <div style={{minHeight:'100vh',background:'#080808',color:'#f0f0f0'}}>
       <Header/>
       <div style={{minHeight:'70vh',display:'flex',alignItems:'center',justifyContent:'center',padding:20}}>
-        <motion.div initial={{opacity:0,scale:.9}} animate={{opacity:1,scale:1}} style={{textAlign:'center',maxWidth:440}}>
+        <motion.div style={{opacity:1}} style={{textAlign:'center',maxWidth:440}}>
           <div style={{width:96,height:96,borderRadius:'50%',background:'rgba(76,175,80,.15)',border:'3px solid #4CAF50',display:'flex',alignItems:'center',justifyContent:'center',margin:'0 auto 24px',fontSize:48,color:'#4CAF50'}}>✓</div>
           <h2 style={{fontFamily:'Montserrat,sans-serif',fontWeight:900,fontSize:30,marginBottom:12}}>Заказ принят!</h2>
           <p style={{color:'#808080',marginBottom:6}}>Номер заказа: <strong style={{color:'#EF5350'}}>#{orderId}</strong></p>

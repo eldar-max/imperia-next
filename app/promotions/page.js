@@ -53,7 +53,7 @@ export default function PromotionsPage() {
 
         <div className="m-cards-2" style={{ display:'grid', gridTemplateColumns:'repeat(auto-fill,minmax(320px,1fr))', gap:28 }}>
           {items.map((p,i) => (
-            <motion.div key={p.id} initial={{opacity:0,y:24}} animate={{opacity:1,y:0}} transition={{delay:i*0.08}}
+            <motion.div key={p.id} style={{opacity:1}} transition={{delay:i*0.08}}
               style={{ borderRadius:20, overflow:'hidden', background:'#1a1a1a', border:'1px solid rgba(255,255,255,0.07)', transition:'all .25s' }}
               onMouseEnter={e=>{e.currentTarget.style.transform='translateY(-5px)';e.currentTarget.style.borderColor='rgba(211,47,47,0.3)'}}
               onMouseLeave={e=>{e.currentTarget.style.transform='';e.currentTarget.style.borderColor='rgba(255,255,255,0.07)'}}>

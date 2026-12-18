@@ -105,7 +105,7 @@ export default function ContactsPage() {
           <div>
             <h2 style={{ fontFamily:'Montserrat,sans-serif', fontWeight:800, fontSize:28, marginBottom:32 }}>{tPage('feedback.title')}</h2>
             {sent ? (
-              <motion.div initial={{opacity:0,scale:.9}} animate={{opacity:1,scale:1}} style={{ textAlign:'center', padding:'48px 0' }}>
+              <motion.div style={{opacity:1}} style={{ textAlign:'center', padding:'48px 0' }}>
                 <div style={{ width:72, height:72, borderRadius:'50%', background:'rgba(76,175,80,0.12)', border:'2px solid #4CAF50', display:'flex', alignItems:'center', justifyContent:'center', margin:'0 auto 18px' }}>
                   <IconCheck size={32} color="#4CAF50"/>
                 </div>

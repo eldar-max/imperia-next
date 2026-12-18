@@ -69,7 +69,7 @@ export default function CartPage() {
           <div>
             <AnimatePresence>
               {cart.map(item => (
-                <motion.div key={item.cartKey} layout initial={{opacity:0,x:-16}} animate={{opacity:1,x:0}} exit={{opacity:0,x:16,height:0,marginBottom:0}}
+                <motion.div key={item.cartKey} layout style={{opacity:1}} exit={{opacity:0,x:16,height:0,marginBottom:0}}
                   style={{ display:'flex', alignItems:'center', gap:18, padding:'18px', borderRadius:18, background:'#1a1a1a', border:'1px solid rgba(255,255,255,0.07)', marginBottom:12 }}>
                   <div style={{ width:86, height:86, borderRadius:14, overflow:'hidden', flexShrink:0 }}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
