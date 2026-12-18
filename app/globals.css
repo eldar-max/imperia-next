@@ -1290,6 +1290,82 @@ img { display: block; max-width: 100%; }
 .ft-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 52px; margin-bottom: 56px; }
 
 /* ═══════════════════════════════════════════════════════════
+   АДМИНКА — мобильная адаптация
+   ═══════════════════════════════════════════════════════════ */
+
+/* На мобиле: убираем отступ сайдбара, добавляем верхний/нижний паддинг */
+@media (max-width: 768px) {
+  /* Контент-область всех админ страниц */
+  [style*="margin-left:220px"],
+  [style*="margin-left: 220px"],
+  [style*="margin-left:64px"],
+  [style*="margin-left: 64px"] {
+    margin-left: 0 !important;
+    padding-top: 56px !important;   /* высота mob-header */
+    padding-bottom: 68px !important; /* высота bottom nav */
+  }
+
+  /* Таблицы — горизонтальный скролл */
+  table {
+    display: block !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+    font-size: 13px !important;
+  }
+
+  /* Статистические карточки 4→2 */
+  [style*="repeat(4,1fr)"],
+  [style*="repeat(4, 1fr)"] {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 12px !important;
+  }
+
+  /* Двухколоночные сетки в админке → одна */
+  [style*="1fr 320px"],
+  [style*="1fr 300px"],
+  [style*="200px 1fr"],
+  [style*="gridTemplateColumns:'1fr 1fr'"] {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  /* Шапка админских страниц (topbar) */
+  [style*="height:64px"][style*="padding:0 24px"] {
+    padding: 0 12px !important;
+    flex-wrap: wrap !important;
+    height: auto !important;
+    min-height: 56px !important;
+    gap: 8px !important;
+  }
+
+  /* Основной контент */
+  [style*="padding:24px"] {
+    padding: 16px !important;
+  }
+
+  /* Кнопки в шапке — меньше */
+  [style*="padding:8px 16px"][style*="fontSize:12"] {
+    padding: 7px 10px !important;
+    font-size: 11px !important;
+  }
+
+  /* Фильтры и поиск */
+  [style*="display:flex"][style*="gap:8"][style*="align-items:center"] {
+    flex-wrap: wrap !important;
+  }
+
+  /* Модальные окна */
+  [style*="max-width:460px"],
+  [style*="max-width:440px"],
+  [style*="max-width:500px"] {
+    width: calc(100vw - 20px) !important;
+    max-width: calc(100vw - 20px) !important;
+    margin: 10px !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
    СТРАНИЦЫ — мобильная адаптация через классы
    ═══════════════════════════════════════════════════════════ */
 
