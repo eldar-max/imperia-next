@@ -1,5 +1,5 @@
-
-  "nav" {
+{
+  "nav": {
     "dashboard": "Башкы бет", "orders": "Заказдар", "menu": "Меню",
     "branches": "Филиалдар", "analytics": "Аналитика",
     "finance": "Финансы", "staff": "Кызматкерлер", "promos": "Акциялар"
@@ -25,4 +25,4 @@
     "amount": "Сумма", "description": "Сүрөттөмө", "branch": "Филиал",
     "date": "Дата", "all": "Баары", "incomes": "Кирешелер", "expenses": "Чыгымдар"
   }
-
+}

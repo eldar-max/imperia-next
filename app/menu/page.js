@@ -118,7 +118,7 @@ export default function MenuPage() {
           </div>
 
           {/* Сетка товаров */}
-          <div style={{ display:'grid', gridTemplateColumns:'repeat(auto-fill, minmax(300px, 1fr))', gap:32 }}>
+          <div className="m-cards-2" style={{ display:'grid', gridTemplateColumns:'repeat(auto-fill, minmax(300px, 1fr))', gap:32 }}>
             {filtered.map(item => (
               <div key={item.id} 
                 style={{ 

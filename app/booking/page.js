@@ -148,7 +148,7 @@ export default function BookingPage() {
             </div>
 
             {/* Имя и телефон */}
-            <div style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:16 }}>
+            <div className="booking-name-row" style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:16 }}>
               <div>
                 <label style={{ display:'block', fontSize:13, fontWeight:600, color:'#909090', marginBottom:8 }}>{tPage('form.name')} *</label>
                 <input value={form.name} onChange={set('name')} placeholder={tPage('form.name')} required style={inp}/>

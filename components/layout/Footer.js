@@ -22,7 +22,7 @@ export default function Footer() {
   return (
     <footer style={{ background:'#111', borderTop:'1px solid rgba(255,255,255,0.06)', padding:'72px 0 32px' }}>
       <div style={{ maxWidth:1300, margin:'0 auto', padding:'0 28px' }}>
-        <div style={{ display:'grid', gridTemplateColumns:'1.4fr 1fr 1fr 1fr', gap:52, marginBottom:56 }}>
+        <div className="ft-grid">
 
           {/* Бренд */}
           <div>

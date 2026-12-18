@@ -165,7 +165,7 @@ function CheckoutContent() {
           ))}
         </div>
 
-        <div style={{display:'grid',gridTemplateColumns:'1fr 300px',gap:28}}>
+        <div className="checkout-layout" style={{display:'grid',gridTemplateColumns:'1fr 300px',gap:28}}>
           {/* Форма */}
           <div style={card}>
             {step===0 && (

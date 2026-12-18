@@ -118,7 +118,7 @@ export default function ProfilePage() {
 
         {/* Настройки */}
         {tab === 'settings' && (
-          <div style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:24, alignItems:'start' }}>
+          <div className="profile-settings" style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:24, alignItems:'start' }}>
             {/* Личные данные */}
             <div style={{ background:'#181818', border:'1px solid rgba(255,255,255,0.07)', borderRadius:20, padding:28 }}>
               <div style={{ fontFamily:'Montserrat,sans-serif', fontWeight:700, fontSize:18, marginBottom:22 }}>

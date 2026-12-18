@@ -64,7 +64,7 @@ export default function CartPage() {
           </button>
         </div>
 
-        <div style={{ display:'grid', gridTemplateColumns:'1fr 360px', gap:32 }}>
+        <div className="cart-layout" style={{ display:'grid', gridTemplateColumns:'1fr 360px', gap:32 }}>
           {/* Товары */}
           <div>
             <AnimatePresence>

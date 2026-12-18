@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --webpack",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
@@ -18,7 +18,7 @@
     "@mancho.devs/authorizer": "^2.12.8",
     "axios": "^1.20.0",
     "firebase": "^12.19.0",
-    "framer-motion": "^13.3.0",
+    "framer-motion": "^11.18.2",
     "next": "16.3.5",
     "node-telegram-bot-api": "^2.1.0",
     "pg": "^8.23.0",
@@ -40,5 +40,12 @@
   },
   "prisma": {
     "seed": "node prisma/seed.js"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "@firebase/util@1.15.3": true,
+    "protobufjs@7.6.6": true,
+    "unrs-resolver@1.12.2": true,
+    "workerd@1.20260704.1": true
   }
 }

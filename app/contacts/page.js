@@ -51,7 +51,7 @@ export default function ContactsPage() {
       <div style={{ maxWidth:1280, margin:'0 auto', padding:'40px 28px 80px' }}>
 
         {/* Карта + список */}
-        <div style={{ display:'grid', gridTemplateColumns:'320px 1fr', gap:28, marginBottom:72 }}>
+        <div className="contacts-map-layout" style={{ display:'grid', gridTemplateColumns:'320px 1fr', gap:28, marginBottom:72 }}>
           <div style={{ display:'flex', flexDirection:'column', gap:10 }}>
             {BRANCHES.map(b => (
               <button key={b.id} onClick={() => setActive(b)}
@@ -80,7 +80,7 @@ export default function ContactsPage() {
         </div>
 
         {/* Контакты + форма */}
-        <div style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:60 }}>
+        <div className="contacts-form-layout" style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:60 }}>
           <div>
             <h2 style={{ fontFamily:'Montserrat,sans-serif', fontWeight:800, fontSize:28, marginBottom:32 }}>{tPage('contact.title')}</h2>
             <div style={{ display:'flex', flexDirection:'column', gap:22 }}>

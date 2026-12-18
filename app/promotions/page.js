@@ -51,7 +51,7 @@ export default function PromotionsPage() {
           ))}
         </div>
 
-        <div style={{ display:'grid', gridTemplateColumns:'repeat(auto-fill,minmax(320px,1fr))', gap:28 }}>
+        <div className="m-cards-2" style={{ display:'grid', gridTemplateColumns:'repeat(auto-fill,minmax(320px,1fr))', gap:28 }}>
           {items.map((p,i) => (
             <motion.div key={p.id} initial={{opacity:0,y:24}} animate={{opacity:1,y:0}} transition={{delay:i*0.08}}
               style={{ borderRadius:20, overflow:'hidden', background:'#1a1a1a', border:'1px solid rgba(255,255,255,0.07)', transition:'all .25s' }}
