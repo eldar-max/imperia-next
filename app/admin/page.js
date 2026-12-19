@@ -76,7 +76,7 @@ export default function AdminDashboard() {
     <div style={{display:'flex',minHeight:'100vh',background:'#080808',color:'#f0f0f0'}}>
       <AdminSidebar collapsed={collapsed} user={user}/>
 
-      <div className='adm-content' style={{marginLeft:collapsed?64:220,flex:1,display:'flex',flexDirection:'column',transition:'margin-left .3s'}}>
+      <div className="adm-content" style={{marginLeft:collapsed?64:220,flex:1},display:'flex',flexDirection:'column',transition:'margin-left .3s'}}>
 
         {/* Топбар */}
         <header style={{height:64,display:'flex',alignItems:'center',padding:'0 24px',gap:16,background:'#111',borderBottom:'1px solid rgba(255,255,255,0.07)',position:'sticky',top:0,zIndex:100}}>
