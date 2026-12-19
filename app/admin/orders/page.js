@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 import { useState, useEffect, useCallback } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
@@ -212,7 +212,7 @@ export default function AdminOrders() {
     <div style={{display:'flex',minHeight:'100vh',background:'#080808',color:'#f0f0f0'}}>
       <Sidebar collapsed={collapsed} user={user}/>
 
-      <div style={{marginLeft:sw,flex:1,display:'flex',flexDirection:'column',transition:'margin-left .3s'}}>
+      <div className='adm-content' style={{marginLeft:sw,flex:1,display:'flex',flexDirection:'column',transition:'margin-left .3s'}}>
 
         {/* Топбар */}
         <header style={{height:64,display:'flex',alignItems:'center',padding:'0 24px',gap:12,background:'#111',borderBottom:'1px solid rgba(255,255,255,0.07)',position:'sticky',top:0,zIndex:100,flexWrap:'wrap'}}>

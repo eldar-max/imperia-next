@@ -1293,15 +1293,12 @@ img { display: block; max-width: 100%; }
    АДМИНКА — мобильная адаптация
    ═══════════════════════════════════════════════════════════ */
 
-/* На мобиле: убираем отступ сайдбара, добавляем верхний/нижний паддинг */
+/* На мобиле: убираем отступ сайдбара */
 @media (max-width: 768px) {
-  /* Контент-область всех админ страниц */
-  [style*="margin-left:220px"],
-  [style*="margin-left: 220px"],
-  [style*="margin-left:64px"],
-  [style*="margin-left: 64px"] {
+  /* Главный контент — убираем marginLeft от сайдбара */
+  .adm-content {
     margin-left: 0 !important;
-    padding-top: 56px !important;   /* высота mob-header */
+    padding-top: 56px !important;    /* высота mob-header */
     padding-bottom: 68px !important; /* высота bottom nav */
   }
 

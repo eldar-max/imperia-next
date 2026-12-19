@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
@@ -160,7 +160,7 @@ export default function AdminMenu() {
         </div>
       </aside>
 
-      <div style={{marginLeft:sw,flex:1,display:'flex',flexDirection:'column',transition:'margin-left .3s'}}>
+      <div className='adm-content' style={{marginLeft:sw,flex:1,display:'flex',flexDirection:'column',transition:'margin-left .3s'}}>
         <header style={{height:70,display:'flex',alignItems:'center',padding:'0 28px',gap:14,background:'linear-gradient(135deg, #1a1a1a 0%, #151515 100%)',borderBottom:'1px solid rgba(211,47,47,0.1)',position:'sticky',top:0,zIndex:100,boxShadow:'0 2px 20px rgba(0,0,0,0.3)',backdropFilter:'blur(10px)'}}>
           <button onClick={()=>setCollapsed(c=>!c)} style={{width:40,height:40,borderRadius:10,background:'rgba(255,255,255,0.03)',border:'1px solid rgba(255,255,255,0.08)',color:'#808080',cursor:'pointer',transition:'all .25s',display:'flex',alignItems:'center',justifyContent:'center'}}
             onMouseEnter={e=>{e.currentTarget.style.background='rgba(211,47,47,0.1)';e.currentTarget.style.borderColor='rgba(211,47,47,0.3)';e.currentTarget.style.color='#EF5350'}}
